@@ -1,1 +1,0 @@
-# tufanmahata.github.io
